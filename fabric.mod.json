@@ -1,0 +1,23 @@
+{
+ "schemaVersion": 1,
+ "id": "aigod",
+ "version": "${version}",
+ "name": "AI Бог",
+ "description": "Грубий бог на ШІ",
+ "authors": [
+  "Ти"
+ ],
+ "license": "CC0-1.0",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.example.AiGod"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.20.1",
+  "minecraft": "~1.21.1",
+  "java": ">=21",
+  "fabric-api": "*"
+ }
+}
